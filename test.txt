@@ -1,3 +1,3 @@
 Hello, this is my first Git file.
 Learning Git and GitHub.
-chaged
+changed
